@@ -1,0 +1,45 @@
+# Built variants
+**/build
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Local configuration
+local.properties
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.swp
+*~
+.DS_Store
+
+# Secrets and credentials
+**/google-services.json
+**/release-keystore.jks
+**/secrets.properties
+
+# Node modules (for seeding scripts)
+node_modules/
+scripts/node_modules/
+
+# Logs
+*.log
+logcat_output.txt
+logcat_output_utf8.txt
+
+# Temp files
+*.tmp
+*.zip
+*.bak
+*usecase_diagram.png
+*PRD.md
+*verification_state_diagram.png
+*er_diagram.png
